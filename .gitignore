@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+.DS_Store
+*.statement.csv
+*.statement.pdf
+private_data/
+
+# Local statements and demonstration data are never part of the source repository.
+*.csv
+*.tsv
+*.pdf
+
+models/*.gguf
+*.gguf
